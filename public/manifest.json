@@ -1,0 +1,18 @@
+{
+  "name": "Passport Guide - 护照与港澳通行证办理指南",
+  "short_name": "Passport Guide",
+  "description": "最详细的护照与港澳通行证办理百科全书，包含材料清单、网上预约、现场流程、费用计算、签注说明、进度查询与各地办理网点信息。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f9fe",
+  "theme_color": "#0f5b68",
+  "orientation": "portrait",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

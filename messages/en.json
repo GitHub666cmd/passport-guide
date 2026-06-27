@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "title": "Passport & Hong Kong/Macao Permit Guide | Nationwide Service",
+    "description": "A comprehensive guide to applying for Chinese passports and Hong Kong/Macao travel permits, including document checklists, online booking, on-site procedures, fees, endorsements, progress tracking, and local office information."
+  },
+  "nav": {
+    "prep": "Documents",
+    "book": "Booking",
+    "flow": "On-site Flow",
+    "fee": "Fees & Endorsements",
+    "progress": "Progress",
+    "validity": "Validity",
+    "faq": "FAQ",
+    "offices": "Local Offices",
+    "tips": "Pro Tips"
+  },
+  "hero": {
+    "badge": "Nationwide Service · In-person Application · Latest Policy",
+    "title": "Passport + HK/Macao Permit",
+    "titleHighlight": "Comprehensive Application Guide",
+    "subtitle": "Document Checklist · Step-by-step Booking · On-site Procedures · Endorsement Guide · Tools & Tracking",
+    "lastUpdate": "Last updated: {date} · Based on the latest NIA guidelines"
+  },
+  "citySelector": {
+    "title": "Select Your City",
+    "description": "Choose your province, city, and district to see local offices and policy details.",
+    "province": "Province",
+    "city": "City",
+    "district": "District",
+    "placeholder": "Please select",
+    "viewGuide": "View Local Guide",
+    "nationalGuide": "View National Guide",
+    "hotCities": "Popular Cities",
+    "noDataTitle": "Office data for this city is being compiled",
+    "noDataDescription": "We currently support selected major cities. More cities will be added soon. Please confirm with local 12367.",
+    "localPolicy": "Local Policy Notes",
+    "officeCount": "{count} offices"
+  },
+  "officeList": {
+    "noData": "No office data available for this district. Please check city-wide offices or contact 12367.",
+    "saturday": "Sat"
+  },
+  "feeCalculator": {
+    "title": "Fee Calculator",
+    "documentFees": "Document Fees",
+    "endorsementFees": "HK/Macao Endorsement Fees",
+    "total": "Estimated Total",
+    "labels": {
+      "passport": "Ordinary Passport",
+      "permit": "HK/Macao Permit",
+      "hkSingle": "HK Single-entry",
+      "hkDouble": "HK Double-entry",
+      "moSingle": "Macao Single-entry",
+      "moDouble": "Macao Double-entry"
+    }
+  },
+  "materialChecklist": {
+    "title": "Document Checklist",
+    "placeholder": "Select applicant type",
+    "progress": "Progress",
+    "options": {
+      "adult": "Ordinary residents aged 16+",
+      "minor": "Minors under 16",
+      "official": "Government/state employees",
+      "renew": "Renewal",
+      "replace": "Replacement for damaged document",
+      "lost": "Replacement for lost document"
+    },
+    "materials": {
+      "adult": ["Original ID card (temporary ID accepted)", "Standard passport photo (free booth at office)"],
+      "minor": ["Minor's household register or ID", "Guardian's original ID", "Birth certificate", "Standard passport photo", "Guardian must accompany"],
+      "official": ["Original ID card", "Employer approval letter (stamped)", "Standard passport photo"],
+      "renew": ["Original ID card", "Old passport/permit", "Standard passport photo"],
+      "replace": ["Original ID card", "Damaged old document or damage statement", "Standard passport photo"],
+      "lost": ["Original ID card", "Loss statement", "Standard passport photo"]
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "copy": "Copy",
+    "copied": "Copied",
+    "call": "Call",
+    "navigate": "Navigate",
+    "back": "Back",
+    "toc": "Contents",
+    "feedback": "Report outdated info",
+    "print": "Print Guide",
+    "share": "Share",
+    "close": "Close",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "more": "View more"
+  },
+  "sections": {
+    "prep": {
+      "title": "1. Required Documents",
+      "general": "General Documents",
+      "generalItems": ["Original ID card (temporary ID accepted)", "Standard passport photo (free booth at office)"],
+      "notes": "Key Notes",
+      "noteItems": [
+        "Available at any exit-entry office nationwide, no residence permit required",
+        "Applicant must appear in person (fingerprints + signature)",
+        "Minors must be accompanied by a guardian"
+      ],
+      "photo": "Photo Requirements",
+      "photoText": "Dark collared clothing, eyebrows and ears visible, no colored contacts/jewelry, no visible teeth when smiling, light makeup allowed. Free self-service photo booth available at the office.",
+      "table": {
+        "group": "Applicant",
+        "materials": "Required Original Documents",
+        "remarks": "Notes"
+      },
+      "tableRows": [
+        {
+          "group": "Ordinary residents aged 16+",
+          "materials": "ID card",
+          "remarks": "Temporary ID card is also valid"
+        },
+        {
+          "group": "Minors under 16",
+          "materials": "Household register or ID + guardian ID + birth certificate",
+          "remarks": "Guardian must accompany; custody proof needed if divorced"
+        },
+        {
+          "group": "Government/state employees",
+          "materials": "Basic documents + employer approval letter",
+          "remarks": "Must be stamped by HR/employer"
+        },
+        {
+          "group": "Renewal / replacement",
+          "materials": "Old document (renewal) or damage statement",
+          "remarks": "No newspaper notice needed for lost documents"
+        }
+      ]
+    },
+    "book": {
+      "title": "2. Online Booking (NIA 12367)",
+      "steps": [
+        "Search for “移民局12367” in WeChat or Alipay",
+        "Complete real-name verification (facial recognition)",
+        "Homepage → Chinese Citizen Services → On-site Appointment",
+        "Select region and appointment time",
+        "Select documents: Ordinary Passport + HK/Macao Permit",
+        "Submit and save the booking QR code"
+      ],
+      "tip": "Missing your appointment three times may affect your credit record.",
+      "calculator": {
+        "title": "Estimated Collection Date",
+        "label": "Select application date",
+        "householdLabel": "Household registration type",
+        "householdOptions": {
+          "local": "Local / within-province",
+          "crossProvince": "Cross-province",
+          "urgent": "Expedited"
+        },
+        "button": "Calculate estimate",
+        "empty": "Please select an application date",
+        "local": "Within-province estimate",
+        "cross": "Cross-province estimate",
+        "urgent": "Expedited estimate",
+        "estimateLabel": "Estimated collection date",
+        "disclaimer": "Within-province applications take around 7 working days; cross-province applications take around 20 calendar days; expedited takes 3-5 working days. For reference only."
+      }
+    },
+    "flow": {
+      "title": "3. On-site Procedure",
+      "checklist": [
+        "Complete online booking (bring original ID card)",
+        "Arrive at the immigration hall and check in with QR code",
+        "Free photo at self-service booth (get receipt)",
+        "Print application form and take queue number",
+        "Submit documents, fingerprints, and electronic signature",
+        "Pay fees (Passport 120 / Permit 60 + endorsement fees)",
+        "Collect acceptance receipt and verify estimated collection date",
+        "Wait for processing; track progress via the mini app",
+        "Collect documents in person or by mail"
+      ],
+      "warning": "Important: After receiving your HK/Macao Permit, check that the back shows a valid endorsement. Without it, you cannot cross the border."
+    },
+    "fee": {
+      "title": "4. Fees & Endorsements",
+      "passportFee": "Document Fees",
+      "passportItems": [
+        "Ordinary passport: 120 RMB",
+        "HK/Macao Permit: 60 RMB",
+        "Passport endorsement: free"
+      ],
+      "visaFee": "Endorsement Fees",
+      "visaItems": [
+        "Single-entry endorsement: 15 RMB",
+        "Double-entry: 30 RMB",
+        "One-year multiple: 80 RMB",
+        "Three-year multiple: 240 RMB"
+      ],
+      "visaTypes": "Endorsement Types",
+      "visaTypeItems": [
+        "Group Tourism L: Available nationwide; can use e-gates for independent travel; 15 RMB per entry. Most recommended.",
+        "Individual Tourism G: Only for residents of open cities; others can use L endorsement.",
+        "T Family Visit / S Business / D Stay / R Talent: Requires relationship or business/study proof.",
+        "Stay period: Up to 7 days per entry (counted from the day after entry); endorsement valid for 3 months."
+      ],
+      "recommendation": "For first-time applicants, we recommend applying for a single-entry group tourism endorsement (L); you do not need to join a tour."
+    },
+    "progress": {
+      "title": "5. Progress Tracking & Pickup",
+      "query": "How to Check",
+      "queryItems": [
+        "“移民局12367” mini app → Application progress",
+        "Official website s.nia.gov.cn",
+        "12367 hotline",
+        "At the accepting office with your receipt"
+      ],
+      "urgent": "Expedited Processing",
+      "urgentText": "Applicable for: funeral visits, serious illness visits, imminent school start, or visa about to expire. Bring supporting documents to the window; no extra fee; 3-5 working days.",
+      "pickup": "Pickup Methods",
+      "pickupText": "Collect in person (ID card + receipt) or by mail (provide address when applying; postage paid on delivery)."
+    },
+    "validity": {
+      "title": "6. Validity & Renewal",
+      "items": [
+        {
+          "title": "Ordinary Passport",
+          "text": "10 years for ages 16+, 5 years for under 16. Recommend renewal when less than 6 months remain."
+        },
+        {
+          "title": "HK/Macao Permit",
+          "text": "10 years for ages 16+, 5 years for under 16. Cannot apply for endorsement if less than 3 months 20 days remain; renew early."
+        },
+        {
+          "title": "When to Renew",
+          "text": "Renew when endorsement pages are full, document is damaged, or name/appearance changes."
+        }
+      ]
+    },
+    "faq": {
+      "title": "7. Frequently Asked Questions",
+      "search": "Search questions...",
+      "items": [
+        {
+          "q": "Can I apply for a passport and HK/Macao Permit together?",
+          "a": "Yes! Select both when booking and complete them in one visit."
+        },
+        {
+          "q": "Can I apply in a different city without a residence permit?",
+          "a": "Yes. Nationwide service means you only need your ID card."
+        },
+        {
+          "q": "Can I go to Macau once I have the permit?",
+          "a": "No, you need a valid endorsement (L or G) within its validity period."
+        },
+        {
+          "q": "How do minors apply?",
+          "a": "Guardian must accompany, bringing household register, birth certificate, and guardian ID."
+        },
+        {
+          "q": "Can I apply only for Hong Kong and not Macau?",
+          "a": "Yes, choose destinations and entries according to your needs."
+        },
+        {
+          "q": "Is “under review” normal?",
+          "a": "Yes, processing typically takes 7-20 days."
+        },
+        {
+          "q": "Can I bring my own photo?",
+          "a": "Yes, if it meets the Exit-Entry Document Photo Guidelines; the free office booth is recommended."
+        },
+        {
+          "q": "Where can I find self-service endorsement kiosks?",
+          "a": "Look near local exit-entry halls or government service centers; some cities offer 24-hour service."
+        }
+      ]
+    },
+    "offices": {
+      "title": "8. Local Offices",
+      "columns": {
+        "name": "Office",
+        "address": "Address",
+        "hours": "Working Hours",
+        "saturday": "Saturday",
+        "phone": "Phone"
+      },
+      "selfService": "24h Self-service Endorsement Kiosk",
+      "hotline": "National Service Hotline"
+    },
+    "tips": {
+      "title": "9. Pro Tips",
+      "items": [
+        {
+          "title": "Best Time to Apply",
+          "text": "Avoid summer/winter holidays and pre-holiday peaks; Tuesday to Thursday mornings are less crowded."
+        },
+        {
+          "title": "Self-service Endorsement Tip",
+          "text": "If you already hold a valid HK/Macao Permit card, you can apply for a group tourism endorsement at a self-service kiosk (instant issuance)."
+        },
+        {
+          "title": "Expedited Documents",
+          "text": "School admission letter, hospital certificate, or family death certificate; copies required."
+        },
+        {
+          "title": "Printable Guide",
+          "text": "This page supports printing (Ctrl+P) with optimized print styles for a paper copy."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "disclaimer": "Information is compiled based on the latest guidelines from the National Immigration Administration and local offices. Temporary on-site requirements take precedence.",
+    "warning": "This guide is shared for free. Always use official channels and beware of fraudulent agents."
+  }
+}
